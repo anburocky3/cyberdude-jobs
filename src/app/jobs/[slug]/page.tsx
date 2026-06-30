@@ -135,10 +135,17 @@ export default async function JobDetailPage({
 
       <div className="container mx-auto py-3 sm:py-5 px-4">
         {isClosed && (
-          <Alert
-            variant="error"
-            title="Application has closed. Please check the CyberDude website for future recruitment."
-          ></Alert>
+          <Alert variant="error" className="font-semibold">
+            Application has closed. Please check the{" "}
+            <a
+              href="https://cyberdudenetworks.com"
+              target="_blank"
+              className="underline"
+            >
+              CyberDude website
+            </a>{" "}
+            for future recruitment.
+          </Alert>
         )}
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Main content */}

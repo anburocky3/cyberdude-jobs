@@ -71,10 +71,17 @@ export default async function JobsPage() {
       <div className="container mx-auto ">
         {!hasOpenJobs && (
           <div className="px-4 mb-6">
-            <Alert
-              variant="error"
-              title="Application has closed. Please check the CyberDude website for future recruitment."
-            />
+            <Alert variant="error" className="font-semibold">
+              Application has closed. Please check the{" "}
+              <a
+                href="https://cyberdudenetworks.com"
+                target="_blank"
+                className="underline"
+              >
+                CyberDude website
+              </a>{" "}
+              for future recruitment.
+            </Alert>
           </div>
         )}
         <section className="sm:pb-10 px-4 mb-12">
